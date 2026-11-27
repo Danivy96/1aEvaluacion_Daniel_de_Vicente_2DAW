@@ -1,0 +1,172 @@
+:root {
+  --color-principal: #EADFCB;
+  --color-fondo: #FBF8F2;
+  --color-tarjeta: #ffffff;
+  --color-texto: #2F3A3F;
+  --color-cabecera: #51a17e;
+  --color-disponible: #3F7A5A;
+  --color-prestado: #B85A44;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", sans-serif;
+  line-height: 1.5;
+}
+
+.titulo-principal,
+.titulo-seccion,
+.tarjeta .titulo {
+  font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", sans-serif;
+}
+
+/*********************************************************************************************/
+.cabecera {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding: 0.75rem 2rem;
+  background-color: var(--color-cabecera);
+}
+
+.titulo-principal {
+  margin: 0 0 0.5rem;
+  font-size: 1.75rem;
+}
+
+.indice {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+}
+
+.indice a {
+  padding: 0.1rem 0.4rem;
+  color: var(--color-texto);
+  text-decoration: none;
+}
+
+.indice a:hover,
+.indice a:focus {
+  background-color: var(--color-texto);
+  color: var(--color-fondo);
+}
+
+/* Contenido */
+.principal {
+  max-width: 75rem;
+  margin: 0 auto;
+  padding: 1.5rem 2rem;
+}
+
+.panel {
+  margin-bottom: 2rem;
+  padding: 1rem 1.5rem;
+  background-color: var(--color-tarjeta);
+  border: 1px solid var(--color-principal);
+  border-radius: 0.75rem;
+}
+
+.datos-panel {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+}
+
+.dato-panel {
+  margin: 0;
+}
+
+.seccion {
+  max-width: 70rem;
+  margin-bottom: 2rem;
+  scroll-margin-top: 7rem;
+}
+
+.titulo-seccion {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+}
+
+/* Tarjetas */
+.rejilla {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.tarjeta {
+  position: relative;
+  width: 30%;
+  max-width: 24rem;
+  margin: 0.5rem;
+  padding: 1rem;
+  background-color: var(--color-tarjeta);
+  border: 2px solid var(--color-principal);
+  border-radius: 0.75rem;
+}
+
+.tarjeta:nth-child(odd) {
+  background-color: var(--color-fondo);
+}
+
+.tarjeta.disponible {
+  border-color: var(--color-disponible);
+}
+
+.tarjeta.prestado {
+  border-color: var(--color-prestado);
+}
+
+.tarjeta .titulo {
+  margin: 0 0 0.25rem;
+  padding-right: 6rem;
+  font-size: 1.15rem;
+}
+
+.tarjeta .autor {
+  margin: 0 0 0.5rem;
+  font-style: italic;
+}
+
+.tarjeta .dato {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+.etiqueta-prestado,
+.etiqueta-disponible {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  padding: 0.1rem 0.5rem;
+  border-radius: 0.5rem;
+  color: var(--color-tarjeta);
+  font-size: 0.75rem;
+}
+
+.etiqueta-prestado {
+  background-color: var(--color-prestado);
+}
+
+.etiqueta-disponible {
+  background-color: var(--color-disponible);
+}
+
+/*********************************************************************************************/
+.pie {
+  padding: 1rem;
+  background-color: var(--color-principal);
+  text-align: center;
+}
+
+.pie p {
+  margin: 0;
+}
